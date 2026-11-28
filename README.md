@@ -1,2 +1,2 @@
 # student-information-system
-Version 1.o
+Version 1.0
